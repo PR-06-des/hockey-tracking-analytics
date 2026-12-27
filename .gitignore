@@ -5,7 +5,7 @@ __pycache__/
 venv/
 
 # Jupyter
-.ipynb_checkpoints/
+
 
 # Datasets
 datasets/
@@ -21,7 +21,6 @@ output_videos/
 
 # Machine learning models
 models/
-*.pt
 *.onnx
 *.pth
 runs/
